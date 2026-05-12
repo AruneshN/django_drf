@@ -6,8 +6,8 @@ from rest_framework.routers import DefaultRouter
 from App.views import student_api
 
 
-
-route=DefaultRouter()
+# for modelviewsets
+route=DefaultRouter() #avoid manually write url
 route.register("student",student_api)
 
 urlpatterns = [
